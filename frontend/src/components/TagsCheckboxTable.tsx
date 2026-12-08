@@ -22,7 +22,7 @@ export default function TagsCheckboxTable({
   return (
     <div className="overflow-x-auto bg-white rounded-xl shadow-md border border-gray-100">
       <table className="table-auto w-full text-left">
-        <thead className="bg-green-500 text-white text-sm uppercase tracking-wider">
+        <thead className="bg-blue-500 text-white text-sm uppercase tracking-wider">
           <tr>
             <th className="px-6 py-3.5">Name</th>
             <th className="px-6 py-3.5 text-center">Assigned</th>
@@ -35,7 +35,7 @@ export default function TagsCheckboxTable({
               <td className="px-6 py-3 text-center">
                 <input
                   type="checkbox"
-                  className="h-4 w-4 text-green-500 focus:ring-green-400 border-gray-300 rounded"
+                  className="h-4 w-4 text-blue-500 focus:ring-blue-400 border-gray-300 rounded"
                   checked={selectedTagIds.includes(tag.id)}
                   onChange={(e) => toggleTag(tag.id, e.target.checked)}
                 />

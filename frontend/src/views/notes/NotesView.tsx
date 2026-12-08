@@ -55,7 +55,7 @@ export default function NotesView() {
   return (
     <section className="bg-blue-50 px-4 py-10 min-h-screen">
       <div className="container m-auto max-w-4xl">
-        <h2 className="text-3xl font-bold text-green-500 mb-6 text-center">
+        <h2 className="text-3xl font-bold text-blue-500 mb-6 text-center">
           My Notes Workspace
         </h2>
 
@@ -68,7 +68,7 @@ export default function NotesView() {
               id="filter"
               value={statusFilter}
               onChange={(e) => setStatusFilter(e.target.value)}
-              className="border rounded px-3 py-1.5 bg-white text-gray-700 shadow-sm focus:outline-none focus:ring-2 focus:ring-green-400"
+              className="border rounded px-3 py-1.5 bg-white text-gray-700 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
             >
               <option value="all">All Notes</option>
               <option value="active">Active</option>
@@ -84,7 +84,7 @@ export default function NotesView() {
               id="tag-filter"
               value={tagFilter}
               onChange={(e) => setTagFilter(e.target.value)}
-              className="border rounded px-3 py-1.5 bg-white text-gray-700 shadow-sm focus:outline-none focus:ring-2 focus:ring-green-400"
+              className="border rounded px-3 py-1.5 bg-white text-gray-700 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
             >
               <option value="all">All Notes</option>
               {tags.map((tag) => (
@@ -98,7 +98,7 @@ export default function NotesView() {
 
         {loading ? (
           <div className="text-center text-gray-500 py-12">
-            <PulseLoader color="#22c55e" />
+            <PulseLoader color="#3b82f6" />
           </div>
         ) : filteredNotes.length === 0 ? (
           <div className="text-center bg-white p-8 rounded-xl shadow-md text-gray-500 italic">

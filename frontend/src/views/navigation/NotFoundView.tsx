@@ -8,7 +8,7 @@ export default function NotFoundView() {
       <p className="text-xl mb-5">This page does not exist</p>
       <Link
         to="/"
-        className="text-white bg-green-700 hover:bg-green-900 rounded-md px-3 py-2 mt-4"
+        className="text-white bg-blue-700 hover:bg-blue-900 rounded-md px-3 py-2 mt-4"
       >
         Volver atrás
       </Link>

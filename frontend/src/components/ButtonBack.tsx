@@ -11,7 +11,7 @@ export default function ButtonBack({ to = '/', label = 'Back' }: ButtonBackProps
       <div className="container m-auto py-6 px-6 max-w-3xl">
         <Link
           to={to}
-          className="text-green-700 bg-green-100 hover:bg-green-200 rounded-md px-3 py-2 text-sm font-medium transition-colors"
+          className="text-blue-700 bg-blue-100 hover:bg-blue-200 rounded-md px-3 py-2 text-sm font-medium transition-colors"
         >
           {label}
         </Link>

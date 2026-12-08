@@ -44,13 +44,13 @@ export default function TagView() {
   if (loading || !tag) {
     return (
       <div className="text-center text-gray-500 py-12">
-        <PulseLoader color="#22c55e" />
+        <PulseLoader color="#3b82f6" />
       </div>
     );
   }
 
   return (
-    <section className="bg-green-50 min-h-screen py-6 px-4">
+    <section className="bg-blue-50 min-h-screen py-6 px-4">
       <div className="max-w-3xl mx-auto space-y-6">
         <div className="bg-white p-8 rounded-lg shadow-md border border-gray-100">
           <div className="flex justify-between items-start mb-6 border-b pb-4">

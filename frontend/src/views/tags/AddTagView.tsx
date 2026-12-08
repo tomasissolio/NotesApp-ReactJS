@@ -32,7 +32,7 @@ export default function AddTagView() {
   });
 
   return (
-    <section className="bg-green-50 min-h-screen py-12">
+    <section className="bg-blue-50 min-h-screen py-12">
       <div className="container m-auto max-w-2xl px-4">
         <div className="bg-white px-6 py-8 shadow-md rounded-md border m-4 md:m-0">
           <form onSubmit={onSubmit}>
@@ -46,7 +46,7 @@ export default function AddTagView() {
                 {...register('name')}
                 type="text"
                 placeholder="Enter tag name..."
-                className="border rounded w-full py-2 px-3 focus:outline-none focus:ring-2 focus:ring-green-400"
+                className="border rounded w-full py-2 px-3 focus:outline-none focus:ring-2 focus:ring-blue-400"
               />
               <span className="text-sm text-red-500 block mt-1">{errors.name?.message}</span>
             </div>
@@ -54,7 +54,7 @@ export default function AddTagView() {
             <div>
               <button
                 type="submit"
-                className="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-full w-full transition-colors duration-200"
+                className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-full w-full transition-colors duration-200"
               >
                 Create Tag
               </button>

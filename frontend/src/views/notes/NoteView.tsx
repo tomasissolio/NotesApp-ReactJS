@@ -57,13 +57,13 @@ export default function NoteView() {
   if (loading || !note) {
     return (
       <div className="text-center text-gray-500 py-12">
-        <PulseLoader color="#22c55e" />
+        <PulseLoader color="#3b82f6" />
       </div>
     );
   }
 
   return (
-    <section className="bg-green-50 min-h-screen py-6 px-4">
+    <section className="bg-blue-50 min-h-screen py-6 px-4">
       <div className="max-w-3xl mx-auto space-y-6">
         <div className="bg-white p-8 rounded-lg shadow-md border border-gray-100">
           <div className="flex justify-between items-start mb-6 border-b pb-4">
@@ -72,7 +72,7 @@ export default function NoteView() {
             </h2>
             <span
               className={`px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider ${
-                note.archived ? 'bg-amber-100 text-amber-800' : 'bg-green-100 text-green-800'
+                note.archived ? 'bg-amber-100 text-amber-800' : 'bg-blue-100 text-blue-800'
               }`}
             >
               {note.archived ? 'Archived' : 'Active'}

@@ -57,7 +57,7 @@ export default function AddNoteView() {
   });
 
   return (
-    <section className="bg-green-50 min-h-screen py-12">
+    <section className="bg-blue-50 min-h-screen py-12">
       <div className="container m-auto max-w-5xl px-4">
         <div className="bg-white px-6 py-8 shadow-md rounded-md border m-4 md:m-0">
           <h2 className="text-3xl text-center font-semibold mb-6 text-gray-800">
@@ -73,7 +73,7 @@ export default function AddNoteView() {
                     {...register('title')}
                     type="text"
                     placeholder="Enter note title..."
-                    className="border rounded w-full py-2 px-3 focus:outline-none focus:ring-2 focus:ring-green-400"
+                    className="border rounded w-full py-2 px-3 focus:outline-none focus:ring-2 focus:ring-blue-400"
                   />
                   <span className="text-sm text-red-500 block mt-1">
                     {errors.title?.message}
@@ -87,7 +87,7 @@ export default function AddNoteView() {
                   <textarea
                     id="body"
                     {...register('body')}
-                    className="border rounded w-full py-2 px-3 focus:outline-none focus:ring-2 focus:ring-green-400"
+                    className="border rounded w-full py-2 px-3 focus:outline-none focus:ring-2 focus:ring-blue-400"
                     rows={6}
                     placeholder="Write your note content here..."
                   ></textarea>
@@ -110,7 +110,7 @@ export default function AddNoteView() {
             <div className="mt-6">
               <button
                 type="submit"
-                className="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-full w-full transition-colors duration-200"
+                className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-full w-full transition-colors duration-200"
               >
                 Create Note
               </button>

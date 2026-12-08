@@ -39,7 +39,7 @@ export default function Navbar() {
   const { to, label } = getBackConfig(name, id);
 
   return (
-    <nav className="bg-green-700 border-b border-green-500 w-full">
+    <nav className="bg-blue-700 border-b border-blue-500 w-full">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between py-4">
           <div>{showBack && <ButtonBack to={to} label={label} />}</div>

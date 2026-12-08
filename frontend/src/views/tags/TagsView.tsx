@@ -25,13 +25,13 @@ export default function TagsView() {
   return (
     <section className="bg-blue-50 px-4 py-10 min-h-screen">
       <div className="container m-auto max-w-4xl">
-        <h2 className="text-3xl font-bold text-green-500 mb-6 text-center">
+        <h2 className="text-3xl font-bold text-blue-500 mb-6 text-center">
           My Tags Workspace
         </h2>
 
         {loading ? (
           <div className="text-center text-gray-500 py-12">
-            <PulseLoader color="#22c55e" />
+            <PulseLoader color="#3b82f6" />
           </div>
         ) : tags.length === 0 ? (
           <div className="text-center bg-white p-8 rounded-xl shadow-md text-gray-500 italic">
